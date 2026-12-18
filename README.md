@@ -17,6 +17,9 @@ Sistema web en PHP y MySQL para la gestión, control, firma y descarga en PDF de
 - Firma de reportes y exportación a PDF.
 - Script de base de datos incluido (`database/qualtum.sql`).
 
+### [PROPIEL - Sistema de Citas Médicas](https://github.com/imadrigalvan/PROPIEL)
+Sistema web en PHP y MySQL para agendar citas médicas, gestionar pacientes y especialistas, y generar consentimientos informados firmados en PDF.
+
 ### [Portafolio Web](https://github.com/imadrigalvan/portafolio_adri)
 Proyecto de portafolio personal desarrollado con tecnologías web.
 
